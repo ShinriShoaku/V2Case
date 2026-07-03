@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="platform_names">
+        <item>TikTok</item>
+        <item>YouTube</item>
+        <item>Facebook</item>
+        <item>Twitch</item>
+        <item>Instagram</item>
+        <item>Custom / Lainnya</item>
+    </string-array>
+
+    <!-- Prefix RTMP server tiap platform. Kosong ("") artinya user isi manual (untuk TikTok/Instagram
+         karena URL server-nya unik per akun/sesi, beda dengan YouTube/Facebook/Twitch yang tetap). -->
+    <string-array name="platform_server_urls">
+        <item></item>
+        <item>rtmp://a.rtmp.youtube.com/live2/</item>
+        <item>rtmps://live-api-s.facebook.com:443/rtmp/</item>
+        <item>rtmp://live.twitch.tv/app/</item>
+        <item></item>
+        <item></item>
+    </string-array>
+    <string-array name="tracking_mode_labels">
+        <item>Power Saver — hemat baterai (skip 30 frame)</item>
+        <item>Balanced — default (skip 15 frame)</item>
+        <item>Performance — paling responsif (skip 5 frame)</item>
+    </string-array>
+</resources>

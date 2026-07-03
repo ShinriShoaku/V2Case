@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">V2Case</string>
+    <string name="settings_title">Pengaturan Face Tracking</string>
+    <string name="tracking_mode_section_title">Mode Tracking</string>
+
+    <string name="mode_power">Power</string>
+    <string name="mode_balance">Balance</string>
+    <string name="mode_performance">Performance</string>
+
+    <string name="auto_thermal_title">Auto Thermal Adjust</string>
+    <string name="auto_thermal_description">
+        Ketika aktif, aplikasi otomatis menurunkan mode tracking dan resolusi
+        deteksi saat HP mulai panas (thermal status SEVERE/CRITICAL), lalu
+        memulihkannya kembali saat suhu normal.
+    </string>
+    <string name="show_face_shape_title">Tampilkan Face Shape</string>
+    <string name="show_face_shape_description">Menampilkan garis bentuk wajah untuk meningkatkan akurasi visual deteksi.</string>
+</resources>
